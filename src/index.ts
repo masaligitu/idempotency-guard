@@ -4,6 +4,13 @@ export {
   IdempotencyConflictError,
   IdempotencyMismatchError,
 } from "./errors.js";
+export { createExpressMiddleware } from "./express.js";
+export type {
+  ExpressIdempotencyOptions,
+  ExpressLikeRequest,
+  ExpressLikeResponse,
+  ExpressNextFn,
+} from "./express.js";
 export {
   IdempotencyGuard,
   createFingerprint,
