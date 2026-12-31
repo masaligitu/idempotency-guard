@@ -1,0 +1,48 @@
+{
+  "name": "idempotency-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript guard against duplicate webhooks, double orders, and concurrent replay requests.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "node --test dist/tests/*.test.js",
+    "pretest": "npm run build"
+  },
+  "keywords": [
+    "idempotency",
+    "webhook",
+    "payments",
+    "typescript",
+    "middleware",
+    "concurrency",
+    "fastify",
+    "express"
+  ],
+  "author": "Ali Furqon (@masaligitu)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/masaligitu/idempotency-guard.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
